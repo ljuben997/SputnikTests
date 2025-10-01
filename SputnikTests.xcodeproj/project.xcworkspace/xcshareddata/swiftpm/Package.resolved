@@ -1,0 +1,24 @@
+{
+  "originHash" : "29a413b5451bd793d870e9a91e5f2a69adcd676c961edb5cbe6fccb81a28b22a",
+  "pins" : [
+    {
+      "identity" : "sputnik",
+      "kind" : "remoteSourceControl",
+      "location" : "git@github.com:ljuben997/sputnik.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "0b884870b2c022a602be8c04c577a0d8cc5b6e2f"
+      }
+    },
+    {
+      "identity" : "swift-syntax",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftlang/swift-syntax.git",
+      "state" : {
+        "revision" : "4799286537280063c85a32f09884cfbca301b1a1",
+        "version" : "602.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}

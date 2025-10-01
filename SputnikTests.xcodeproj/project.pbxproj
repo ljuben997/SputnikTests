@@ -6,66 +6,32 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXContainerItemProxy section */
-		569CB0D42E8D488700E823E2 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 569CB0BE2E8D488600E823E2 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 569CB0C52E8D488600E823E2;
-			remoteInfo = SputnikTests;
-		};
-		569CB0DE2E8D488700E823E2 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 569CB0BE2E8D488600E823E2 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 569CB0C52E8D488600E823E2;
-			remoteInfo = SputnikTests;
-		};
-/* End PBXContainerItemProxy section */
+/* Begin PBXBuildFile section */
+		569CB1152E8D494700E823E2 /* Sputnik in Frameworks */ = {isa = PBXBuildFile; productRef = 569CB1142E8D494700E823E2 /* Sputnik */; };
+		569CB1172E8D494700E823E2 /* SputnikMacros in Frameworks */ = {isa = PBXBuildFile; productRef = 569CB1162E8D494700E823E2 /* SputnikMacros */; };
+		569CB1192E8D494700E823E2 /* SputnikSharedResources in Frameworks */ = {isa = PBXBuildFile; productRef = 569CB1182E8D494700E823E2 /* SputnikSharedResources */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		569CB0C62E8D488600E823E2 /* SputnikTests.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SputnikTests.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		569CB0D32E8D488700E823E2 /* SputnikTestsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SputnikTestsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		569CB0DD2E8D488700E823E2 /* SputnikTestsUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SputnikTestsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		569CB10C2E8D493B00E823E2 /* SputnikTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SputnikTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		569CB0C82E8D488600E823E2 /* SputnikTests */ = {
+		569CB10D2E8D493B00E823E2 /* SputnikTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = SputnikTests;
-			sourceTree = "<group>";
-		};
-		569CB0D62E8D488700E823E2 /* SputnikTestsTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = SputnikTestsTests;
-			sourceTree = "<group>";
-		};
-		569CB0E02E8D488700E823E2 /* SputnikTestsUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = SputnikTestsUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		569CB0C32E8D488600E823E2 /* Frameworks */ = {
+		569CB1092E8D493B00E823E2 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		569CB0D02E8D488700E823E2 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		569CB0DA2E8D488700E823E2 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
+				569CB1172E8D494700E823E2 /* SputnikMacros in Frameworks */,
+				569CB1192E8D494700E823E2 /* SputnikSharedResources in Frameworks */,
+				569CB1152E8D494700E823E2 /* Sputnik in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -75,9 +41,8 @@
 		569CB0BD2E8D488600E823E2 = {
 			isa = PBXGroup;
 			children = (
-				569CB0C82E8D488600E823E2 /* SputnikTests */,
-				569CB0D62E8D488700E823E2 /* SputnikTestsTests */,
-				569CB0E02E8D488700E823E2 /* SputnikTestsUITests */,
+				569CB10D2E8D493B00E823E2 /* SputnikTests */,
+				569CB1132E8D494700E823E2 /* Frameworks */,
 				569CB0C72E8D488600E823E2 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -85,83 +50,45 @@
 		569CB0C72E8D488600E823E2 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				569CB0C62E8D488600E823E2 /* SputnikTests.app */,
-				569CB0D32E8D488700E823E2 /* SputnikTestsTests.xctest */,
-				569CB0DD2E8D488700E823E2 /* SputnikTestsUITests.xctest */,
+				569CB10C2E8D493B00E823E2 /* SputnikTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		569CB1132E8D494700E823E2 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		569CB0C52E8D488600E823E2 /* SputnikTests */ = {
+		569CB10B2E8D493B00E823E2 /* SputnikTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 569CB0E72E8D488700E823E2 /* Build configuration list for PBXNativeTarget "SputnikTests" */;
+			buildConfigurationList = 569CB1102E8D493B00E823E2 /* Build configuration list for PBXNativeTarget "SputnikTests" */;
 			buildPhases = (
-				569CB0C22E8D488600E823E2 /* Sources */,
-				569CB0C32E8D488600E823E2 /* Frameworks */,
-				569CB0C42E8D488600E823E2 /* Resources */,
+				569CB1082E8D493B00E823E2 /* Sources */,
+				569CB1092E8D493B00E823E2 /* Frameworks */,
+				569CB10A2E8D493B00E823E2 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				569CB0C82E8D488600E823E2 /* SputnikTests */,
+				569CB10D2E8D493B00E823E2 /* SputnikTests */,
 			);
 			name = SputnikTests;
 			packageProductDependencies = (
+				569CB1142E8D494700E823E2 /* Sputnik */,
+				569CB1162E8D494700E823E2 /* SputnikMacros */,
+				569CB1182E8D494700E823E2 /* SputnikSharedResources */,
 			);
 			productName = SputnikTests;
-			productReference = 569CB0C62E8D488600E823E2 /* SputnikTests.app */;
-			productType = "com.apple.product-type.application";
-		};
-		569CB0D22E8D488700E823E2 /* SputnikTestsTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 569CB0EA2E8D488700E823E2 /* Build configuration list for PBXNativeTarget "SputnikTestsTests" */;
-			buildPhases = (
-				569CB0CF2E8D488700E823E2 /* Sources */,
-				569CB0D02E8D488700E823E2 /* Frameworks */,
-				569CB0D12E8D488700E823E2 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				569CB0D52E8D488700E823E2 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				569CB0D62E8D488700E823E2 /* SputnikTestsTests */,
-			);
-			name = SputnikTestsTests;
-			packageProductDependencies = (
-			);
-			productName = SputnikTestsTests;
-			productReference = 569CB0D32E8D488700E823E2 /* SputnikTestsTests.xctest */;
+			productReference = 569CB10C2E8D493B00E823E2 /* SputnikTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		569CB0DC2E8D488700E823E2 /* SputnikTestsUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 569CB0ED2E8D488700E823E2 /* Build configuration list for PBXNativeTarget "SputnikTestsUITests" */;
-			buildPhases = (
-				569CB0D92E8D488700E823E2 /* Sources */,
-				569CB0DA2E8D488700E823E2 /* Frameworks */,
-				569CB0DB2E8D488700E823E2 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				569CB0DF2E8D488700E823E2 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				569CB0E02E8D488700E823E2 /* SputnikTestsUITests */,
-			);
-			name = SputnikTestsUITests;
-			packageProductDependencies = (
-			);
-			productName = SputnikTestsUITests;
-			productReference = 569CB0DD2E8D488700E823E2 /* SputnikTestsUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
@@ -173,16 +100,8 @@
 				LastSwiftUpdateCheck = 2600;
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
-					569CB0C52E8D488600E823E2 = {
+					569CB10B2E8D493B00E823E2 = {
 						CreatedOnToolsVersion = 26.0.1;
-					};
-					569CB0D22E8D488700E823E2 = {
-						CreatedOnToolsVersion = 26.0.1;
-						TestTargetID = 569CB0C52E8D488600E823E2;
-					};
-					569CB0DC2E8D488700E823E2 = {
-						CreatedOnToolsVersion = 26.0.1;
-						TestTargetID = 569CB0C52E8D488600E823E2;
 					};
 				};
 			};
@@ -195,34 +114,21 @@
 			);
 			mainGroup = 569CB0BD2E8D488600E823E2;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				569CB0F02E8D48B000E823E2 /* XCRemoteSwiftPackageReference "sputnik" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 569CB0C72E8D488600E823E2 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				569CB0C52E8D488600E823E2 /* SputnikTests */,
-				569CB0D22E8D488700E823E2 /* SputnikTestsTests */,
-				569CB0DC2E8D488700E823E2 /* SputnikTestsUITests */,
+				569CB10B2E8D493B00E823E2 /* SputnikTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		569CB0C42E8D488600E823E2 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		569CB0D12E8D488700E823E2 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		569CB0DB2E8D488700E823E2 /* Resources */ = {
+		569CB10A2E8D493B00E823E2 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -232,21 +138,7 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		569CB0C22E8D488600E823E2 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		569CB0CF2E8D488700E823E2 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		569CB0D92E8D488700E823E2 /* Sources */ = {
+		569CB1082E8D493B00E823E2 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -254,19 +146,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXTargetDependency section */
-		569CB0D52E8D488700E823E2 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 569CB0C52E8D488600E823E2 /* SputnikTests */;
-			targetProxy = 569CB0D42E8D488700E823E2 /* PBXContainerItemProxy */;
-		};
-		569CB0DF2E8D488700E823E2 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 569CB0C52E8D488600E823E2 /* SputnikTests */;
-			targetProxy = 569CB0DE2E8D488700E823E2 /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		569CB0E52E8D488700E823E2 /* Debug */ = {
@@ -322,7 +201,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -380,7 +259,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -390,151 +269,41 @@
 			};
 			name = Release;
 		};
-		569CB0E82E8D488700E823E2 /* Debug */ = {
+		569CB1112E8D493B00E823E2 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = LAA69LK8PF;
-				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = test.SputnikTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
-				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		569CB0E92E8D488700E823E2 /* Release */ = {
+		569CB1122E8D493B00E823E2 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = LAA69LK8PF;
-				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = test.SputnikTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		569CB0EB2E8D488700E823E2 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = LAA69LK8PF;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = test.SputnikTestsTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SputnikTests.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SputnikTests";
-			};
-			name = Debug;
-		};
-		569CB0EC2E8D488700E823E2 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = LAA69LK8PF;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = test.SputnikTestsTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SputnikTests.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SputnikTests";
-			};
-			name = Release;
-		};
-		569CB0EE2E8D488700E823E2 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = LAA69LK8PF;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = test.SputnikTestsUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = SputnikTests;
-			};
-			name = Debug;
-		};
-		569CB0EF2E8D488700E823E2 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = LAA69LK8PF;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = test.SputnikTestsUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = SputnikTests;
 			};
 			name = Release;
 		};
@@ -550,34 +319,45 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		569CB0E72E8D488700E823E2 /* Build configuration list for PBXNativeTarget "SputnikTests" */ = {
+		569CB1102E8D493B00E823E2 /* Build configuration list for PBXNativeTarget "SputnikTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				569CB0E82E8D488700E823E2 /* Debug */,
-				569CB0E92E8D488700E823E2 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		569CB0EA2E8D488700E823E2 /* Build configuration list for PBXNativeTarget "SputnikTestsTests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				569CB0EB2E8D488700E823E2 /* Debug */,
-				569CB0EC2E8D488700E823E2 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		569CB0ED2E8D488700E823E2 /* Build configuration list for PBXNativeTarget "SputnikTestsUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				569CB0EE2E8D488700E823E2 /* Debug */,
-				569CB0EF2E8D488700E823E2 /* Release */,
+				569CB1112E8D493B00E823E2 /* Debug */,
+				569CB1122E8D493B00E823E2 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		569CB0F02E8D48B000E823E2 /* XCRemoteSwiftPackageReference "sputnik" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "git@github.com:ljuben997/sputnik.git";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		569CB1142E8D494700E823E2 /* Sputnik */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 569CB0F02E8D48B000E823E2 /* XCRemoteSwiftPackageReference "sputnik" */;
+			productName = Sputnik;
+		};
+		569CB1162E8D494700E823E2 /* SputnikMacros */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 569CB0F02E8D48B000E823E2 /* XCRemoteSwiftPackageReference "sputnik" */;
+			productName = SputnikMacros;
+		};
+		569CB1182E8D494700E823E2 /* SputnikSharedResources */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 569CB0F02E8D48B000E823E2 /* XCRemoteSwiftPackageReference "sputnik" */;
+			productName = SputnikSharedResources;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 569CB0BE2E8D488600E823E2 /* Project object */;
 }
